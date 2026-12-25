@@ -6702,4 +6702,127 @@ href="https://ept-zip-viewer.biggercurlew8.chatgpt.site/">3D點雲瀏覽器</a><
         <tag>3D</tag>
       </tags>
   </entry>
+  <entry>
+    <title>AI代理人@工務行政</title>
+    <url>/posts/2382941718/</url>
+    <content><![CDATA[<h2 id="前言">前言</h2>
+<p>最近開始接委外技術服務廠商的工務行政，發現有大量的公文往返、各式各樣的會議記錄，雖然發文內容並不難但是東西雜，很多日期節點需要注意，畢竟日期一旦有延遲就會跟逾期罰款會有直接關聯，不夠細心的人有可能無法勝任，畢竟公文書有些是紙本、有些是電子檔，而且每個檔案都會對應到各式各樣不同的工程名稱。</p>
+<p>檔案管理對工務行政非常重要，剛好我又是個不太細心的人，因緣際會下，乾脆把所有紙本檔都掃描成電子檔PDF，內容五花八門，有會議記錄、廠商來文、機關發文等等一大堆分散在不同的派案中，畢竟數位治理的重要來源就是檔案，有資料AI才有機會協助，想試試看到底AI可以做到什麼程度，經幾周的測試，不試還好，一試成主顧，故來撰寫這篇文章記錄整個過程，以及最重要我認為AI代理人能夠實質應用在什麼地方。</p>
+<span id="more"></span>
+<h2 id="工具">工具</h2>
+<p>AI代理人的工具很多元，我曾經測試過ChatGPT桌面版，經某一次改版後都要從微軟商店(Microsoft
+store)更新後就果斷放棄，因為政府資安政策不允許單位使用微軟商店進行應用程式下載與更新，雖然這個政策很奇怪但好像也只能接受。尋尋覓覓了一下，剛好黑五的時候我有跟朋友一起辦理Google
+Gemini
+Pro的家庭號套餐，發現Antigravity這套工具，他的使用上跟ChatGPT有點像，額度給的還真大方，便開始朝這套工具進行各種情境的嘗試。</p>
+<p><a href="https://antigravity.google/">Antigravity下載連結</a></p>
+<h3 id="操作畫面">操作畫面</h3>
+<p><img src="1.png" alt="Fig 1.操作畫面" /> ### 1. 點選新對話
+基本上每個都是對話，你可以開新的，也可以點舊的（它會出現在閒置）。如果它在背景做好你都沒理它，就會出現在未讀。</p>
+<h3 id="選擇專案">2. 選擇專案</h3>
+<p>指的就是你要這次對話預設可以摸到哪個資料夾。你也可以直接給它資料夾路徑叫它去翻，或是把檔案拉進來丟給它。</p>
+<h3 id="設定權限">3. 設定權限</h3>
+<p>你可以要它感到敏感的時候就問你（要求審查），也可以讓它一直瘋狂做（Turbo），或是自己設定（自動）。</p>
+<h3 id="設定模型">4. 設定模型</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">模型</th>
+<th style="text-align: left;">定位與強項</th>
+<th style="text-align: left;">速度 / 額度消耗</th>
+<th style="text-align: left;">用途</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Gemini Carbon</strong></td>
+<td style="text-align: left;">最聰明、推理最深</td>
+<td style="text-align: left;">較慢 / 消耗高</td>
+<td
+style="text-align: left;">拿來解最難的問題，或是最後幫忙檢查有沒有漏掉什麼。</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Gemini Neon</strong></td>
+<td style="text-align: left;">均衡型主力</td>
+<td style="text-align: left;">中 / 性價比高</td>
+<td style="text-align: left;">平常主力寫程式或改東西用它最剛好。</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Gemini Helium</strong></td>
+<td style="text-align: left;">新一代快速主力</td>
+<td style="text-align: left;">快 / 消耗低</td>
+<td
+style="text-align: left;">想快點拿到結果、又不想太耗額度時用這個。</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Gemini Hydrogen</strong></td>
+<td style="text-align: left;">基礎快速執行</td>
+<td style="text-align: left;">快 / 消耗低</td>
+<td style="text-align: left;">處理簡單小事或改個小地方就夠用了。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="情境">情境</h2>
+<h3 id="一公文整理">一、公文整理</h3>
+<p>平常我們跑案件，資料常常長得很雜： * <strong>廠商來文</strong>：紙本
+* <strong>簽名簿</strong>：紙本 * <strong>會議紀錄</strong>：電子檔 *
+<strong>機關發文</strong>：電子檔</p>
+<p>我把所有紙本直接掃成<strong>同一份
+PDF</strong>，再連同其他電子檔全部丟進同一個資料夾，然後在 Antigravity
+裡直接叫它幫我做完這幾件事：</p>
+<ol type="1">
+<li><strong>讀懂內容並拆分</strong>：把整份掃描檔裡混在一起的廠商來文、簽名簿找出來。</li>
+<li><strong>依派案與階段分類</strong>：把所有電子檔和掃描檔配對，整理出各個派案在不同階段的工作資料。</li>
+<li><strong>自動合併成 PDF
+附件</strong>：把對應的<strong>會議紀錄</strong>跟<strong>簽名簿掃描頁</strong>夾在一起，做成該筆發文的附件
+PDF。</li>
+<li><strong>統一歸檔</strong>：最後依照<strong>事件順序、發文日期、文號</strong>排好命名跟資料夾。</li>
+</ol>
+<figure>
+<img src="2.png" alt="Fig 2.整理後的資料夾及檔名" />
+<figcaption aria-hidden="true">Fig 2.整理後的資料夾及檔名</figcaption>
+</figure>
+<h3 id="二公文清冊">二、公文清冊</h3>
+<p>公文往返會有很多文號，每次要找東西都要一個一個資料夾點開很麻煩。這時候可以請
+Gemini 翻閱整理好的資料夾，幫我生出一份清冊，裡面放這幾個欄位： -
+<strong>發文日 / 收文日</strong> - <strong>文號</strong> -
+<strong>概要</strong> - <strong>檔案路徑（超連結）</strong></p>
+<p>這樣做完有兩個好處： 1.
+<strong>查時效很方便</strong>：之後要算逾期罰款，不用翻公文就能直接對收文日。
+2.
+<strong>方便核對真偽</strong>：想看原始內容時，直接點檔案路徑的超連結就能打開確認。</p>
+<figure>
+<img src="3.png" alt="Fig 3.整理後的公文清冊" />
+<figcaption aria-hidden="true">Fig 3.整理後的公文清冊</figcaption>
+</figure>
+<h3 id="三公文擬稿">三、公文擬稿</h3>
+<p>資料整理好、清冊也建完之後，下一步就是擬稿了。平常公文系統有支援
+<strong>DI
+檔匯入</strong>，既然前面資料都在同一個專案裡，就可以直接請它看懂案件脈絡，幫我把稿寫好、順便轉成
+DI 檔：</p>
+<ul>
+<li><strong>可生成的類型</strong>：函稿、簽呈。</li>
+<li><strong>直接匯入系統</strong>：不用再自己複製貼上、重新拉格式，它會把專案內容（像受文者、主旨、說明、依據文號）整理好，直接生出
+<strong>DI 檔</strong> 讓我匯進公文系統再進行微調。</li>
+</ul>
+<figure>
+<img src="4.png" alt="Fig 4.公文系統使用的DI檔" />
+<figcaption aria-hidden="true">Fig 4.公文系統使用的DI檔</figcaption>
+</figure>
+<h2 id="結語">結語</h2>
+<p>AI經過那麼多次的迭代後，通用模型的部分已經非常的厲害，若要跟一般的使用者操作有所差異，我認為最大的差異就是資料治理，工務行政的業務大多圍繞在公文書的往返，各式各樣的會議記錄，然而這些內容並不是通用模型有辦法容易取得的內容，而AI代理人除了夠聰明外，預設讓他能取得專案內容，反而更能激發出這些資料的價值，不然說實話，PDF躺在那邊大概要用到的機會也沒幾次，畢竟那麼多份，要讓人一個一個點開去讀，還是有點麻煩的。</p>
+<p>整理資料、查詢資料、公文擬稿，這些比較無關緊要的功能可以適度放給AI代理人去協助完成，對機關承辦來說反而能夠有更多的時間做<strong>決策判斷</strong>，當然公文送發這件事還是要由自己插卡片輸入PING碼後送出以示負責，目前的測試體驗可以讓很多瑣碎的公文們讓AI代理自主完成，至於資料安全這問題，我只能建議大家還是要適時做好<strong>備份321</strong>，難保有一天AI代理人把雲端砍了，結果雲端也同步到雲端就真的完蛋了。</p>
+]]></content>
+      <categories>
+        <category>專案原理</category>
+      </categories>
+      <tags>
+        <tag>AI代理人</tag>
+      </tags>
+  </entry>
 </search>
