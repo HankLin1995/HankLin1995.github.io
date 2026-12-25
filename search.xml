@@ -14,8 +14,12 @@ Gemini
 Pro的家庭號套餐，發現Antigravity這套工具，他的使用上跟ChatGPT有點像，額度給的還真大方，便開始朝這套工具進行各種情境的嘗試。</p>
 <p><a href="https://antigravity.google/">Antigravity下載連結</a></p>
 <h3 id="操作畫面">操作畫面</h3>
-<p><img src="1.png" alt="Fig 1.操作畫面" /> ### 1. 點選新對話
-基本上每個都是對話，你可以開新的，也可以點舊的（它會出現在閒置）。如果它在背景做好你都沒理它，就會出現在未讀。</p>
+<figure>
+<img src="1.png" alt="Fig 1.操作畫面" />
+<figcaption aria-hidden="true">Fig 1.操作畫面</figcaption>
+</figure>
+<h3 id="點選新對話">1. 點選新對話</h3>
+<p>基本上每個都是對話，你可以開新的，也可以點舊的（它會出現在閒置）。如果它在背景做好你都沒理它，就會出現在未讀。</p>
 <h3 id="選擇專案">2. 選擇專案</h3>
 <p>指的就是你要這次對話預設可以摸到哪個資料夾。你也可以直接給它資料夾路徑叫它去翻，或是把檔案拉進來丟給它。</p>
 <h3 id="設定權限">3. 設定權限</h3>
@@ -67,23 +71,23 @@ style="text-align: left;">想快點拿到結果、又不想太耗額度時用這
 </table>
 <h2 id="情境">情境</h2>
 <h3 id="一公文整理">一、公文整理</h3>
-<p>平常我們跑案件，資料常常長得很雜2：</p>
+<p>平常我們跑案件，資料常常長得很雜：</p>
 <ul>
-<li><strong>廠商來文</strong>：紙本</li>
-<li><strong>簽名簿</strong>：紙本</li>
-<li><strong>會議紀錄</strong>：電子檔</li>
-<li><strong>機關發文</strong>：電子檔</li>
+<li>廠商來文：紙本</li>
+<li>簽名簿：紙本</li>
+<li>會議紀錄：電子檔</li>
+<li>機關發文：電子檔</li>
 </ul>
 <p>我把所有紙本直接掃成<strong>同一份
 PDF</strong>，再連同其他電子檔全部丟進同一個資料夾，然後在 Antigravity
 裡直接叫它幫我做完這幾件事：</p>
 <ol type="1">
-<li><strong>讀懂內容並拆分</strong>：把整份掃描檔裡混在一起的廠商來文、簽名簿找出來。</li>
-<li><strong>依派案與階段分類</strong>：把所有電子檔和掃描檔配對，整理出各個派案在不同階段的工作資料。</li>
-<li><strong>自動合併成 PDF
-附件</strong>：把對應的<strong>會議紀錄</strong>跟<strong>簽名簿掃描頁</strong>夾在一起，做成該筆發文的附件
+<li>讀懂內容並拆分：把整份掃描檔裡混在一起的廠商來文、簽名簿找出來。</li>
+<li>依派案與階段分類：把所有電子檔和掃描檔配對，整理出各個派案在不同階段的工作資料。</li>
+<li>自動合併成 PDF
+附件：把對應的<strong>會議紀錄</strong>跟<strong>簽名簿掃描頁</strong>夾在一起，做成該筆發文的附件
 PDF。</li>
-<li><strong>統一歸檔</strong>：最後依照<strong>事件順序、發文日期、文號</strong>排好命名跟資料夾。</li>
+<li>統一歸檔：最後依照<strong>事件順序、發文日期、文號</strong>排好命名跟資料夾。</li>
 </ol>
 <figure>
 <img src="2.png" alt="Fig 2.整理後的資料夾及檔名" />
@@ -93,15 +97,15 @@ PDF。</li>
 <p>公文往返會有很多文號，每次要找東西都要一個一個資料夾點開很麻煩。這時候可以請
 Gemini 翻閱整理好的資料夾，幫我生出一份清冊，裡面放這幾個欄位：</p>
 <ul>
-<li><strong>發文日 / 收文日</strong></li>
-<li><strong>文號</strong></li>
-<li><strong>概要</strong></li>
-<li><strong>檔案路徑（超連結）</strong></li>
+<li>發文日 / 收文日</li>
+<li>文號</li>
+<li>概要</li>
+<li>檔案路徑（超連結）</li>
 </ul>
 <p>這樣做完有兩個好處：</p>
 <ol type="1">
-<li><strong>查時效很方便</strong>：之後要算逾期罰款，不用翻公文就能直接對收文日。</li>
-<li><strong>方便核對真偽</strong>：想看原始內容時，直接點檔案路徑的超連結就能打開確認。</li>
+<li>之後要算逾期罰款，不用翻公文就能直接對收文日。</li>
+<li>想看原始內容時，直接點檔案路徑的超連結就能打開確認。</li>
 </ol>
 <figure>
 <img src="3.png" alt="Fig 3.整理後的公文清冊" />
@@ -111,12 +115,9 @@ Gemini 翻閱整理好的資料夾，幫我生出一份清冊，裡面放這幾�
 <p>資料整理好、清冊也建完之後，下一步就是擬稿了。平常公文系統有支援
 <strong>DI
 檔匯入</strong>，既然前面資料都在同一個專案裡，就可以直接請它看懂案件脈絡，幫我把稿寫好、順便轉成
-DI 檔：</p>
-<ul>
-<li><strong>可生成的類型</strong>：函稿、簽呈。</li>
-<li><strong>直接匯入系統</strong>：不用再自己複製貼上、重新拉格式，它會把專案內容（像受文者、主旨、說明、依據文號）整理好，直接生出
-<strong>DI 檔</strong> 讓我匯進公文系統再進行微調。</li>
-</ul>
+DI
+檔，不用再自己複製貼上、重新拉格式，它會把專案內容（像受文者、主旨、說明、依據文號）整理好，直接生出
+<strong>DI 檔</strong> 讓我匯進公文系統再進行微調。</p>
 <figure>
 <img src="4.png" alt="Fig 4.公文系統使用的DI檔" />
 <figcaption aria-hidden="true">Fig 4.公文系統使用的DI檔</figcaption>
